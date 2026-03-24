@@ -8,7 +8,7 @@ const ContactSection = () => {
     company: '',
     email: '',
     phone: '',
-    requirement: '',
+    requirement: ''
   });
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [isSubmitted, setIsSubmitted] = useState(false);
@@ -16,7 +16,7 @@ const ContactSection = () => {
   const handleChange = (e) => {
     setFormData({
       ...formData,
-      [e.target.name]: e.target.value,
+      [e.target.name]: e.target.value
     });
   };
 
@@ -26,7 +26,7 @@ const ContactSection = () => {
 
     // Mock submission - will be replaced with actual API call
     const result = await mockContactSubmission(formData);
-    
+
     setTimeout(() => {
       setIsSubmitting(false);
       setIsSubmitted(true);
@@ -35,7 +35,7 @@ const ContactSection = () => {
         company: '',
         email: '',
         phone: '',
-        requirement: '',
+        requirement: ''
       });
 
       setTimeout(() => {
@@ -107,8 +107,8 @@ const ContactSection = () => {
                 <div>
                   <div className="font-semibold text-gray-900 mb-1">Location</div>
                   <p className="text-gray-600">
-                    Industrial Area, Phase 1<br />
-                    Mumbai, Maharashtra, India
+                    No: 1-66, Back to Praveen Marbles<br />
+                    
                   </p>
                 </div>
               </div>
@@ -136,8 +136,8 @@ const ContactSection = () => {
 
           {/* Contact Form */}
           <div className="bg-gray-50 rounded-2xl p-8">
-            {isSubmitted ? (
-              <div className="flex flex-col items-center justify-center h-full text-center py-12">
+            {isSubmitted ?
+            <div className="flex flex-col items-center justify-center h-full text-center py-12">
                 <div className="bg-green-100 p-4 rounded-full mb-4">
                   <CheckCircle className="text-green-600" size={48} />
                 </div>
@@ -147,23 +147,23 @@ const ContactSection = () => {
                 <p className="text-gray-600">
                   Your request has been submitted successfully. Our team will contact you shortly.
                 </p>
-              </div>
-            ) : (
-              <form onSubmit={handleSubmit} className="space-y-6">
+              </div> :
+
+            <form onSubmit={handleSubmit} className="space-y-6">
                 <div>
                   <label htmlFor="name" className="block text-sm font-semibold text-gray-900 mb-2">
                     Full Name *
                   </label>
                   <input
-                    type="text"
-                    id="name"
-                    name="name"
-                    required
-                    value={formData.name}
-                    onChange={handleChange}
-                    className="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-[#ff6a00] focus:ring-2 focus:ring-[#ff6a00]/20 outline-none transition-all"
-                    placeholder="Enter your name"
-                  />
+                  type="text"
+                  id="name"
+                  name="name"
+                  required
+                  value={formData.name}
+                  onChange={handleChange}
+                  className="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-[#ff6a00] focus:ring-2 focus:ring-[#ff6a00]/20 outline-none transition-all"
+                  placeholder="Enter your name" />
+
                 </div>
 
                 <div>
@@ -171,15 +171,15 @@ const ContactSection = () => {
                     Company Name *
                   </label>
                   <input
-                    type="text"
-                    id="company"
-                    name="company"
-                    required
-                    value={formData.company}
-                    onChange={handleChange}
-                    className="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-[#ff6a00] focus:ring-2 focus:ring-[#ff6a00]/20 outline-none transition-all"
-                    placeholder="Enter company name"
-                  />
+                  type="text"
+                  id="company"
+                  name="company"
+                  required
+                  value={formData.company}
+                  onChange={handleChange}
+                  className="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-[#ff6a00] focus:ring-2 focus:ring-[#ff6a00]/20 outline-none transition-all"
+                  placeholder="Enter company name" />
+
                 </div>
 
                 <div>
@@ -187,15 +187,15 @@ const ContactSection = () => {
                     Email Address *
                   </label>
                   <input
-                    type="email"
-                    id="email"
-                    name="email"
-                    required
-                    value={formData.email}
-                    onChange={handleChange}
-                    className="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-[#ff6a00] focus:ring-2 focus:ring-[#ff6a00]/20 outline-none transition-all"
-                    placeholder="your.email@company.com"
-                  />
+                  type="email"
+                  id="email"
+                  name="email"
+                  required
+                  value={formData.email}
+                  onChange={handleChange}
+                  className="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-[#ff6a00] focus:ring-2 focus:ring-[#ff6a00]/20 outline-none transition-all"
+                  placeholder="your.email@company.com" />
+
                 </div>
 
                 <div>
@@ -203,15 +203,15 @@ const ContactSection = () => {
                     Phone Number *
                   </label>
                   <input
-                    type="tel"
-                    id="phone"
-                    name="phone"
-                    required
-                    value={formData.phone}
-                    onChange={handleChange}
-                    className="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-[#ff6a00] focus:ring-2 focus:ring-[#ff6a00]/20 outline-none transition-all"
-                    placeholder="+91 123 456 7890"
-                  />
+                  type="tel"
+                  id="phone"
+                  name="phone"
+                  required
+                  value={formData.phone}
+                  onChange={handleChange}
+                  className="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-[#ff6a00] focus:ring-2 focus:ring-[#ff6a00]/20 outline-none transition-all"
+                  placeholder="+91 123 456 7890" />
+
                 </div>
 
                 <div>
@@ -219,41 +219,41 @@ const ContactSection = () => {
                     Your Requirement *
                   </label>
                   <textarea
-                    id="requirement"
-                    name="requirement"
-                    required
-                    value={formData.requirement}
-                    onChange={handleChange}
-                    rows={4}
-                    className="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-[#ff6a00] focus:ring-2 focus:ring-[#ff6a00]/20 outline-none transition-all resize-none"
-                    placeholder="Tell us about your safety requirements..."
-                  />
+                  id="requirement"
+                  name="requirement"
+                  required
+                  value={formData.requirement}
+                  onChange={handleChange}
+                  rows={4}
+                  className="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-[#ff6a00] focus:ring-2 focus:ring-[#ff6a00]/20 outline-none transition-all resize-none"
+                  placeholder="Tell us about your safety requirements..." />
+
                 </div>
 
                 <button
-                  type="submit"
-                  disabled={isSubmitting}
-                  className="w-full bg-[#ff6a00] text-white px-8 py-4 rounded-lg font-semibold hover:bg-[#e55d00] transition-all shadow-lg hover:shadow-xl flex items-center justify-center gap-2 group disabled:opacity-50 disabled:cursor-not-allowed"
-                >
-                  {isSubmitting ? (
-                    <>
+                type="submit"
+                disabled={isSubmitting}
+                className="w-full bg-[#ff6a00] text-white px-8 py-4 rounded-lg font-semibold hover:bg-[#e55d00] transition-all shadow-lg hover:shadow-xl flex items-center justify-center gap-2 group disabled:opacity-50 disabled:cursor-not-allowed">
+
+                  {isSubmitting ?
+                <>
                       <div className="w-5 h-5 border-2 border-white/30 border-t-white rounded-full animate-spin"></div>
                       Submitting...
-                    </>
-                  ) : (
-                    <>
+                    </> :
+
+                <>
                       Submit Request
                       <Send className="group-hover:translate-x-1 transition-transform" size={18} />
                     </>
-                  )}
+                }
                 </button>
               </form>
-            )}
+            }
           </div>
         </div>
       </div>
-    </section>
-  );
+    </section>);
+
 };
 
 export default ContactSection;
